@@ -1,0 +1,75 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 914 >>
+stream
+0.478 0.110 0.173 rg 0 812 595 30 re f
+BT /F2 20 Tf 0.478 0.110 0.173 rg 60 766.0 Td (Formulario de FÌsica 1 \(ejemplo\)) Tj ET
+BT /F2 13.5 Tf 0.478 0.110 0.173 rg 60 726.0 Td (Cinem·tica) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 704.0 Td (v = v0 + a∑t          x = x0 + v0∑t + Ω∑a∑t≤          v≤ = v0≤ + 2∑a∑Dx) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 686.0 Td (Proyectil: x = v0∑cos\(theta\)∑t     y = h0 + v0∑sen\(theta\)∑t - Ω∑g∑t≤) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 668.0 Td (Circular: ac = v≤/r) Tj ET
+BT /F2 13.5 Tf 0.478 0.110 0.173 rg 60 646.0 Td (Din·mica) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 624.0 Td (suma F = m∑a          fk = µk∑N          fs <= µs∑N) Tj ET
+BT /F2 13.5 Tf 0.478 0.110 0.173 rg 60 602.0 Td (Constantes) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 580.0 Td (g = 9.81 m/s≤ \(valor usado en los problemas del curso\)) Tj ET
+BT /F1 10 Tf 0.42 0.36 0.37 rg 290 40 Td (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 853 >>
+stream
+0.478 0.110 0.173 rg 0 812 595 30 re f
+BT /F2 13.5 Tf 0.478 0.110 0.173 rg 60 766.0 Td (Trabajo y energÌa) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 744.0 Td (W = F∑d∑cos\(theta\)     K = Ω∑m∑v≤     U_g = m∑g∑y     U_e = Ω∑k∑x≤) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 726.0 Td (K_i + U_i + W_nc = K_f + U_f          P = W/t = F∑v) Tj ET
+BT /F2 13.5 Tf 0.478 0.110 0.173 rg 60 704.0 Td (Cantidad de movimiento) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 682.0 Td (p = m∑v          J = F_prom∑t = p_f - p_i) Tj ET
+BT /F2 13.5 Tf 0.478 0.110 0.173 rg 60 660.0 Td (RotaciÛn) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 638.0 Td (omega = omega0 + alfa∑t     v = omega∑r     I_disco = Ω∑M∑R≤) Tj ET
+BT /F3 11.5 Tf 0.17 0.11 0.12 rg 88 620.0 Td (suma tau = I∑alfa     K_rot = Ω∑I∑omega≤     L = I∑omega) Tj ET
+BT /F1 10 Tf 0.42 0.36 0.37 rg 290 40 Td (2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+10 0 obj
+<< /Title <FEFF0046006F0072006D0075006C006100720069006F0020006400650020004600ED007300690063006100200031002000280065006A0065006D0070006C006F0029> /Author <FEFF00450071007500690070006F00200064006F00630065006E007400650020006400650020004600ED007300690063006100200031002000280064006F00630075006D0065006E0074006F00200064006500200065006A0065006D0070006C006F0029> /Producer (generar_pdfs_demo.py) /CreationDate (D:20261217090000-05'00') >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000431 00000 n 
+0000001396 00000 n 
+0000001542 00000 n 
+0000002446 00000 n 
+0000002592 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+startxref
+3040
+%%EOF

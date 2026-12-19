@@ -1,0 +1,54 @@
+%PDF-1.7
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 910 >>
+stream
+0.478 0.110 0.173 rg 0 812 595 30 re f
+BT /F2 20 Tf 0.478 0.110 0.173 rg 60 766.0 Td (Solución - Examen parcial \(ejemplo\)) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 730.0 Td (Resultados redondeados a tres cifras significativas. Documento de ejemplo.) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 704.5 Td (1. A·B = -5 m² ;  cos\(phi\) = -5/\(5.385·5.477\) => phi = 99.8° ;  |A×B| = |\(24, -13,) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 689.0 Td (10\)| = 29.1 m².) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 669.5 Td (2. v² = r·g·\(sen 15° + µs·cos 15°\)/\(cos 15° - µs·sen 15°\) = 587 m²/s²  =>  v = 24.2) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 654.0 Td (m/s.) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 634.5 Td (3. ½·k·x² = 4.50 J ; pérdida por fricción = 0.491 J ; h = 4.01 J / \(0.50·9.81\) = 0.817) Tj ET
+BT /F1 11 Tf 0.17 0.11 0.12 rg 60 619.0 Td (m.) Tj ET
+BT /F1 10 Tf 0.42 0.36 0.37 rg 290 40 Td (Solución) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+8 0 obj
+<< /Title <FEFF004500780061006D0065006E0020007000610072006300690061006C002000280065006A0065006D0070006C006F00290020002D00200073006F006C00750063006900F3006E> /Author <FEFF00450071007500690070006F00200064006F00630065006E007400650020006400650020004600ED007300690063006100200031002000280064006F00630075006D0065006E0074006F00200064006500200065006A0065006D0070006C006F0029> /Producer (generar_pdfs_demo.py) /CreationDate (D:20261217090000-05'00') >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000001386 00000 n 
+0000001532 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R /Info 8 0 R >>
+startxref
+1991
+%%EOF
